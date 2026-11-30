@@ -59,7 +59,7 @@
 		"prettier-plugin-organize-imports": "4.3.0",
 		"prettier-plugin-tailwindcss": "0.8.1",
 		"rimraf": "6.1.4",
-		"semantic-release": "25.0.9",
+		"semantic-release": "26.0.1",
 		"tailwindcss": "4.3.5",
 		"typescript": "6.0.3",
 		"vite-tsconfig-paths": "6.1.1",
